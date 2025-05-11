@@ -8,7 +8,7 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import {cn} from "@/lib/utils";
 import { useEffect, useState } from 'react';
-import { ImageOff, Poetry } from 'lucide-react';
+import { ImageOff, FileText } from 'lucide-react';
 
 
 interface PoemDisplayProps {
@@ -69,7 +69,7 @@ export function PoemDisplay({ imageUrl, poem, isLoading, error, imageAltText = "
             )}
             {!isLoading && !error && !poem && (
               <div className="text-center text-muted-foreground py-10">
-                <Poetry size={48} className="mx-auto mb-2"/>
+                <FileText size={48} className="mx-auto mb-2"/>
                 <p>Your generated poem will appear here.</p>
               </div>
             )}
@@ -90,3 +90,4 @@ export function PoemDisplay({ imageUrl, poem, isLoading, error, imageAltText = "
     </Card>
   );
 }
+
